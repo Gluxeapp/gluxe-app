@@ -17,16 +17,16 @@ type Prodotto = { codice: string; nome: string; linea: string; descrizione?: str
 const prodotti: Prodotto[] = [
   {
     codice: "HB-SH-10",
-    nome: "Kit Routine Botox",
-    linea: "Hair Botox",
-    descrizione: "Shampoo + Maschera + Final Spray + pochette Gluxe",
+    nome: "Protocollo K-HEC Longevity",
+    linea: "K-HEC Longevity",
+    descrizione: "Prime Wash + Filler Mask + Luxe Glow + pochette G LUXE",
     prezzo: 10690,
     ordine: 0,
   },
-  { codice: "HB-SH", nome: "Shampoo Botox", linea: "Hair Botox", prezzo: 3390, foto: "shampoo-hair-botox.png", ordine: 10 },
-  { codice: "HB-MA", nome: "Maschera Botox", linea: "Hair Botox", prezzo: 3990, foto: "mask-hair-botox.png", ordine: 20 },
-  { codice: "HB-FS", nome: "Spray Botox 10in1", linea: "Hair Botox", prezzo: 3490, foto: "final-spray-hair-botox.png", ordine: 30 },
-  { codice: "DX-SH", nome: "Shampoo Detox", linea: "Detox", prezzo: 3290, foto: "shampoo-detox.png", ordine: 40 },
+  { codice: "HB-SH", nome: "Prime Wash", linea: "K-HEC Longevity", prezzo: 3390, foto: "shampoo-hair-botox.png", ordine: 10 },
+  { codice: "HB-MA", nome: "Filler Mask", linea: "K-HEC Longevity", prezzo: 3990, foto: "mask-hair-botox.png", ordine: 20 },
+  { codice: "HB-FS", nome: "Luxe Glow", linea: "K-HEC Longevity", prezzo: 3490, foto: "final-spray-hair-botox.png", ordine: 30 },
+  { codice: "DX-SH", nome: "Prime Wash Detox", linea: "K-HEC Longevity", prezzo: 3290, foto: "shampoo-detox.png", ordine: 40 },
 ];
 
 try {
