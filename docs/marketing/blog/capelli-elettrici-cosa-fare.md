@@ -109,6 +109,6 @@ Il vero problema adesso è un altro: **come proteggere il capello ogni giorno**,
 
 > ### Il gesto quotidiano che chiude la cuticola
 >
-> Lo **Spray Botox 10in1 G LUXE** si usa senza risciacquo, dopo ogni lavaggio, su capelli bagnati e tamponati. Avvolge e sigilla la cuticola, protegge i capelli dalle aggressioni esterne e lascia un effetto lucido. Dà il massimo dopo lo Shampoo e la Maschera Botox, perché tiene dentro il capello tutto quello che hai messo prima.
+> Il **Luxe Glow G LUXE** si usa senza risciacquo, dopo ogni lavaggio, su capelli bagnati e tamponati. Avvolge e sigilla la cuticola, protegge i capelli dalle aggressioni esterne e lascia un effetto lucido. Dà il massimo dopo il Prime Wash e la Filler Mask, perché tiene dentro il capello tutto quello che hai messo prima.
 >
-> **[Scopri lo Spray Botox 10in1 →](INSERIRE-QUI-INDIRIZZO-PAGINA-SPRAY-BOTOX-10IN1-DEL-SITO)**
+> **[Scopri il Luxe Glow →](INSERIRE-QUI-INDIRIZZO-PAGINA-SPRAY-BOTOX-10IN1-DEL-SITO)**

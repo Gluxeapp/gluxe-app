@@ -587,7 +587,7 @@ a:hover .copertina-img { transform: scale(1.03); }
     </a>
     <nav class="menu" aria-label="Menu principale">
       <a href="index.html#prodotti">Prodotti</a>
-      <a href="index.html#routine">Routine</a>
+      <a href="protocollo-k-hec-longevity.html">Protocollo</a>
       <a href="index.html#test">Test del capello</a>
       <a href="blog.html" aria-current="page">Blog</a>
       <a href="chi-siamo.html">Chi siamo</a>
@@ -717,12 +717,12 @@ a:hover .copertina-img { transform: scale(1.03); }
       <p class="evidenza">Il vero problema adesso è un altro: <strong>come proteggere il capello ogni giorno</strong>, prima che si secchi, invece di rincorrere l'elettricità quando ormai è arrivata.</p>
 
         <aside class="chiamata-kit" aria-label="Il gesto quotidiano che chiude la cuticola">
-          <img src="img/spray.jpg" alt="Spray Botox 10in1 G LUXE da 150 ml con il tappino dorato">
+          <img src="img/spray.jpg" alt="Luxe Glow G LUXE da 150 ml con il tappino dorato">
           <div>
-            <span class="etichetta">Nella routine G LUXE</span>
+            <span class="etichetta">Nel protocollo G LUXE</span>
             <b>Il gesto quotidiano che chiude la cuticola</b>
-            <p>Lo <strong>Spray Botox 10in1 G LUXE</strong> si usa senza risciacquo, dopo ogni lavaggio, su capelli bagnati e tamponati. Avvolge e sigilla la cuticola, protegge i capelli dalle aggressioni esterne e lascia un effetto lucido. Dà il massimo dopo lo Shampoo e la <a href="maschera-botox.html">Maschera Botox</a>, perché tiene dentro il capello tutto quello che hai messo prima.</p>
-            <a class="btn btn-oro" href="INSERIRE-QUI-INDIRIZZO-PAGINA-SPRAY-BOTOX-10IN1-DEL-SITO">Scopri lo Spray Botox 10in1</a>
+            <p>Il <strong>Luxe Glow G LUXE</strong> si usa senza risciacquo, dopo ogni lavaggio, su capelli bagnati e tamponati. Avvolge e sigilla la cuticola, protegge i capelli dalle aggressioni esterne e lascia un effetto lucido. Dà il massimo dopo il Prime Wash e la <a href="filler-mask.html">Filler Mask</a>, perché tiene dentro il capello tutto quello che hai messo prima.</p>
+            <a class="btn btn-oro" href="INSERIRE-QUI-INDIRIZZO-PAGINA-SPRAY-BOTOX-10IN1-DEL-SITO">Scopri il Luxe Glow</a>
           </div>
         </aside>
 
@@ -781,7 +781,7 @@ a:hover .copertina-img { transform: scale(1.03); }
         <p class="motto">Nata per brillare</p>
         <p class="hashtag">#NataPerBrillare</p>
       </div>
-      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Linea Hair Botox</a></li><li><a href="index.html#prodotti">Shampoo Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
+      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Protocollo K-HEC Longevity</a></li><li><a href="index.html#prodotti">Prime Wash Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
       <div><h4>G LUXE</h4><ul><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="carriera.html">Diventa incaricata</a></li><li><a href="blog.html">Blog</a></li><li><a href="#inizio" data-apri="">Trova la tua incaricata</a></li></ul></div>
       <div><h4>Informazioni</h4><ul><li><a href="#inizio">Privacy</a></li><li><a href="#inizio">Cookie</a></li><li><a href="#inizio">Note legali</a></li></ul></div>
     </div>
@@ -826,7 +826,7 @@ document.addEventListener("click", async e => {
 });
 
 const velo = document.getElementById("velo"), modulo = document.getElementById("modulo"), sel = document.getElementById("m-prodotto"), esito = document.getElementById("esito");
-sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Shampoo Botox", "Shampoo Detox", "Maschera Botox", "Spray Botox 10in1", "Kit Routine Botox"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
+sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Prime Wash", "Prime Wash Detox", "Filler Mask", "Luxe Glow", "Protocollo K-HEC Longevity", "Luxe Ricci Perfetti"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
 let ultimo = null;
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-apri]");

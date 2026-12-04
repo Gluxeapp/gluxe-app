@@ -416,7 +416,7 @@ a:hover .copertina-img { transform: scale(1.03); }
     </a>
     <nav class="menu" aria-label="Menu principale">
       <a href="index.html#prodotti">Prodotti</a>
-      <a href="index.html#routine">Routine</a>
+      <a href="protocollo-k-hec-longevity.html">Protocollo</a>
       <a href="index.html#test">Test del capello</a>
       <a href="blog.html" aria-current="page">Blog</a>
       <a href="chi-siamo.html">Chi siamo</a>
@@ -481,12 +481,12 @@ a:hover .copertina-img { transform: scale(1.03); }
       <h3>Risciacquare in fretta</h3>
       <p>I residui lasciano i capelli opachi e pesanti. Risciacqua finché le lunghezze non scorrono pulite tra le dita.</p>
 
-      <a class="prodotto-citato" href="maschera-botox.html">
-        <img src="img/maschera.jpg" alt="Maschera Botox G LUXE">
+      <a class="prodotto-citato" href="filler-mask.html">
+        <img src="img/maschera.jpg" alt="Filler Mask G LUXE">
         <div>
           <span class="meta">Nella routine G LUXE</span>
-          <div class="nome">Maschera Botox</div>
-          <p>Il trattamento intensivo della linea Hair Botox, nel vasetto in vetro ambrato da 250 ml.</p>
+          <div class="nome">Filler Mask</div>
+          <p>Il trattamento intensivo del protocollo K-HEC Longevity, nel vasetto in vetro ambrato da 250 ml.</p>
           <span class="link-sotto">Scopri la maschera</span>
         </div>
       </a>
@@ -497,14 +497,14 @@ a:hover .copertina-img { transform: scale(1.03); }
       <div class="invito-test">
         <span class="etichetta">Risorsa gratuita</span>
         <b>Scopri la tua porosità in 8 domande</b>
-        <p>Fai il test del capello: ricevi via email il tuo profilo e la routine di 7 giorni pensata per te.</p>
+        <p>Fai il test del capello: ricevi via email il tuo profilo e il Piano 7 giorni pensato per te.</p>
         <div class="azioni"><a class="btn btn-oro" href="index.html#test">Fai il test del capello</a></div>
       </div>
 
       <h2>Domande frequenti</h2>
       <div class="domande">
         <details><summary>Posso usare la maschera al posto del balsamo?</summary><p>Sì, nella routine G LUXE la maschera prende il posto del balsamo. Usare entrambi di solito non serve e rischia di appesantire.</p></details>
-        <details><summary>E se ho la cute grassa e le punte secche?</summary><p>Scegli uno shampoo pensato per la cute grassa, come lo Shampoo Detox, e applica la maschera solo su lunghezze e punte.</p></details>
+        <details><summary>E se ho la cute grassa e le punte secche?</summary><p>Scegli uno shampoo pensato per la cute grassa, come il Prime Wash Detox, e applica la maschera solo su lunghezze e punte.</p></details>
         <details><summary>Posso usarla anche sui capelli colorati?</summary><p>Controlla le indicazioni sulla confezione. In caso di dubbi, chiedi alla tua incaricata o prenota la consulenza tricologica gratuita dalla pagina del test.</p></details>
       </div>
 
@@ -563,7 +563,7 @@ a:hover .copertina-img { transform: scale(1.03); }
         <p class="motto">Nata per brillare</p>
         <p class="hashtag">#NataPerBrillare</p>
       </div>
-      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Linea Hair Botox</a></li><li><a href="index.html#prodotti">Shampoo Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
+      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Protocollo K-HEC Longevity</a></li><li><a href="index.html#prodotti">Prime Wash Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
       <div><h4>G LUXE</h4><ul><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="carriera.html">Diventa incaricata</a></li><li><a href="blog.html">Blog</a></li><li><a href="#inizio" data-apri="">Trova la tua incaricata</a></li></ul></div>
       <div><h4>Informazioni</h4><ul><li><a href="#inizio">Privacy</a></li><li><a href="#inizio">Cookie</a></li><li><a href="#inizio">Note legali</a></li></ul></div>
     </div>
@@ -608,7 +608,7 @@ document.addEventListener("click", async e => {
 });
 
 const velo = document.getElementById("velo"), modulo = document.getElementById("modulo"), sel = document.getElementById("m-prodotto"), esito = document.getElementById("esito");
-sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Shampoo Botox", "Shampoo Detox", "Maschera Botox", "Spray Botox 10in1", "Kit Routine Botox"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
+sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Prime Wash", "Prime Wash Detox", "Filler Mask", "Luxe Glow", "Protocollo K-HEC Longevity", "Luxe Ricci Perfetti"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
 let ultimo = null;
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-apri]");

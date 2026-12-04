@@ -587,7 +587,7 @@ a:hover .copertina-img { transform: scale(1.03); }
     </a>
     <nav class="menu" aria-label="Menu principale">
       <a href="index.html#prodotti">Prodotti</a>
-      <a href="index.html#routine">Routine</a>
+      <a href="protocollo-k-hec-longevity.html">Protocollo</a>
       <a href="index.html#test">Test del capello</a>
       <a href="blog.html" aria-current="page">Blog</a>
       <a href="chi-siamo.html">Chi siamo</a>
@@ -719,12 +719,12 @@ a:hover .copertina-img { transform: scale(1.03); }
       <p class="evidenza">Il problema non è più <em>quante volte</em> lavi i capelli. È <strong>con che cosa</strong>: ti serve uno shampoo che pulisca a fondo la cute senza seccarla, e che aiuti a riportare il sebo in equilibrio invece di toglierlo tutto ogni volta.</p>
 
         <aside class="chiamata-kit" aria-label="Uno shampoo pensato per la cute che si sporca in fretta">
-          <img src="img/shampoo-detox.jpg" alt="Shampoo Detox G LUXE, flacone ambrato con tappo oro">
+          <img src="img/shampoo-detox.jpg" alt="Prime Wash Detox G LUXE, flacone ambrato con tappo oro">
           <div>
-            <span class="etichetta">Nella routine G LUXE</span>
+            <span class="etichetta">Nel protocollo G LUXE</span>
             <b>Uno shampoo pensato per la cute che si sporca in fretta</b>
-            <p>Lo <strong>Shampoo Detox G LUXE</strong> è nato per cute e capelli che producono troppo sebo. Deterge con delicatezza senza disidratare la cute e aiuta a regolarne il sebo. Contiene provitamina B5 e aloe, alga fucus, lawsonia per dare corpo ai capelli e oli essenziali di rosmarino, menta, eucalipto, lavanda e tea tree, che lasciano una piacevole sensazione di freschezza.</p>
-            <a class="btn btn-oro" href="INSERIRE-QUI-INDIRIZZO-PAGINA-SHAMPOO-DETOX-DEL-SITO">Scopri lo Shampoo Detox</a>
+            <p>Il <strong>Prime Wash Detox G LUXE</strong> è nato per cute e capelli che producono troppo sebo. Deterge con delicatezza senza disidratare la cute e aiuta a regolarne il sebo. Contiene provitamina B5 e aloe, alga fucus, lawsonia per dare corpo ai capelli e oli essenziali di rosmarino, menta, eucalipto, lavanda e tea tree, che lasciano una piacevole sensazione di freschezza.</p>
+            <a class="btn btn-oro" href="INSERIRE-QUI-INDIRIZZO-PAGINA-SHAMPOO-DETOX-DEL-SITO">Scopri il Prime Wash Detox</a>
           </div>
         </aside>
 
@@ -783,7 +783,7 @@ a:hover .copertina-img { transform: scale(1.03); }
         <p class="motto">Nata per brillare</p>
         <p class="hashtag">#NataPerBrillare</p>
       </div>
-      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Linea Hair Botox</a></li><li><a href="index.html#prodotti">Shampoo Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
+      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Protocollo K-HEC Longevity</a></li><li><a href="index.html#prodotti">Prime Wash Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
       <div><h4>G LUXE</h4><ul><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="carriera.html">Diventa incaricata</a></li><li><a href="blog.html">Blog</a></li><li><a href="#inizio" data-apri="">Trova la tua incaricata</a></li></ul></div>
       <div><h4>Informazioni</h4><ul><li><a href="#inizio">Privacy</a></li><li><a href="#inizio">Cookie</a></li><li><a href="#inizio">Note legali</a></li></ul></div>
     </div>
@@ -828,7 +828,7 @@ document.addEventListener("click", async e => {
 });
 
 const velo = document.getElementById("velo"), modulo = document.getElementById("modulo"), sel = document.getElementById("m-prodotto"), esito = document.getElementById("esito");
-sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Shampoo Botox", "Shampoo Detox", "Maschera Botox", "Spray Botox 10in1", "Kit Routine Botox"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
+sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Prime Wash", "Prime Wash Detox", "Filler Mask", "Luxe Glow", "Protocollo K-HEC Longevity", "Luxe Ricci Perfetti"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
 let ultimo = null;
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-apri]");

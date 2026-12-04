@@ -1,9 +1,9 @@
 # Test del capello G LUXE · bozza
 
-Bozza del 10/11/2026, **da approvare dal fondatore** (decisione S9 di `docs/sito-vetrina.md`). È la prima risorsa gratuita del sito vetrina: 8 domande, poi l'email per ricevere **il risultato e il Protocollo G LUXE di 7 giorni**. Alla fine c'è anche la richiesta di una **consulenza tricologica gratuita** (sezione 10).
+Bozza del 10/11/2026, **da approvare dal fondatore** (decisione S9 di `docs/sito-vetrina.md`). È la prima risorsa gratuita del sito vetrina: 8 domande, poi l'email per ricevere **il risultato e il Piano 7 giorni**. Alla fine c'è anche la richiesta di una **consulenza tricologica gratuita** (sezione 10).
 
 Rev. 2 del 10/11/2026: adottate le idee del riferimento indicato dal fondatore (sezione 8, decisione T7).
-Rev. 3 del 10/11/2026 (fondatore): **nessun risultato a schermo**; il risultato arriva solo via email insieme al protocollo (T6); pulsante per la consulenza tricologica gratuita.
+Rev. 3 del 10/11/2026 (fondatore): **nessun risultato a schermo**; il risultato arriva solo via email insieme al Piano 7 giorni (T6); pulsante per la consulenza tricologica gratuita.
 Rev. 4 del 10/11/2026 (fondatore): il risultato **cita e spiega la porosità** (testi del test Kisecret, app del fondatore); prodotti scelti da porosità e cute grassa (T4).
 
 Tutto ciò che è tra **[parentesi quadre]** va verificato o completato. In particolare: modo d'uso, tempi di posa e frequenze dei prodotti vanno presi dalle etichette e dalle schede tecniche G LUXE, non da questa bozza.
@@ -212,13 +212,13 @@ Porosità 3+3+3+3+3 = 15 → **alta**. Cute grassa: no. Profilo: PR 9, AS 6, RI 
 **Esempio 4.** Risposte: 1 "In ordine", 2 "Moltissimo", 3 "Quasi niente", 4 "Liscia", 5 "Niente di particolare", 6 "Ogni giorno", 7 "In ordine", 8 "Leggerezza".
 Porosità 1+1+1+1+1 = 5 → **bassa**. Cute grassa: sì. Profilo: EQ 6, LE 5 → **Capelli in equilibrio**. Prodotti: Shampoo Detox + Spray Botox 10in1.
 
-## 6. Il Protocollo G LUXE di 7 giorni
+## 6. Il Piano 7 giorni
 
 Arriva **via email** insieme al risultato, dopo la conferma dell'indirizzo. Cambia con la **porosità**; con la **cute grassa** lo Shampoo Botox diventa Shampoo Detox, massaggiato solo sulla cute, e la maschera non va mai vicino alle radici. Quantità, tempi di posa e modo d'uso vengono dalle **schede tecniche** dei prodotti (T3): nella bozza sono tra [parentesi quadre].
 
 "Shampoo" qui sotto = Shampoo Botox, oppure Shampoo Detox con la cute grassa.
 
-**Porosità bassa: protocollo che alleggerisce**
+**Porosità bassa: piano che alleggerisce**
 1. *Ripartenza.* Shampoo con acqua tiepida: toglie l'accumulo di prodotto rimasto in superficie. Tampona con l'asciugamano; se le punte sono ancora secche, 1–2 spruzzi di Spray Botox 10in1 solo sulle punte. Poi una foto delle lunghezze alla luce naturale, sempre nello stesso punto.
 2. *Osservazione.* Nessun prodotto. Pettina e senti consistenza e profumo.
 3. *Continua.* Shampoo, poi [1–2] spruzzi di Spray Botox 10in1 solo sulle punte.
@@ -227,7 +227,7 @@ Arriva **via email** insieme al risultato, dopo la conferma dell'indirizzo. Camb
 6. *Verifica.* Nessun prodotto. Guarda i capelli asciutti alla luce naturale e passa le dita lungo una ciocca.
 7. *Confronto.* Nuova foto nello stesso punto, confronto con il giorno 1 e i segnali di "Cosa ti dirà che funziona".
 
-**Porosità media: protocollo che conserva**
+**Porosità media: piano che conserva**
 1. *Ripartenza.* Shampoo; Maschera Botox su lunghezze e punte, posa [dalla scheda tecnica]; risciacquo tiepido; Spray Botox 10in1. Poi la foto delle lunghezze.
 2. *Osservazione.* Nessun prodotto.
 3. *Mantenimento.* Shampoo; Spray Botox 10in1 sulle punte.
@@ -236,7 +236,7 @@ Arriva **via email** insieme al risultato, dopo la conferma dell'indirizzo. Camb
 6. *Verifica.* Nessun prodotto.
 7. *Confronto.* Foto e segnali.
 
-**Porosità alta: protocollo che riempie e sigilla**
+**Porosità alta: piano che riempie e sigilla**
 1. *Riempimento.* Shampoo con acqua tiepida; Maschera Botox dalle lunghezze alle punte, posa [la più lunga indicata] [con cuffia e asciugamano caldo, se la scheda lo prevede]; risciacquo tiepido; Spray Botox 10in1 per sigillare, poi pettina. Poi la foto delle lunghezze.
 2. *Osservazione.* Nessun prodotto.
 3. *Mantenimento.* Shampoo; Spray Botox 10in1 su lunghezze e punte.
@@ -249,13 +249,13 @@ L'email contiene anche: profilo (titolo, descrizione, consigli pratici), porosit
 
 ## 7. Dopo l'ultima domanda
 
-1. **Nessun risultato a schermo.** Appare il riquadro **"Il tuo risultato è pronto"**: "Ti mandiamo via email il profilo dei tuoi capelli e il tuo Protocollo G LUXE di 7 giorni." Campi: email (obbligatoria), nome (facoltativo). Spunte:
-   - obbligatoria: "Ho letto l'informativa privacy" (serve a mandare risultato e protocollo);
+1. **Nessun risultato a schermo.** Appare il riquadro **"Il tuo risultato è pronto"**: "Ti mandiamo via email il profilo dei tuoi capelli e il tuo Piano 7 giorni." Campi: email (obbligatoria), nome (facoltativo). Spunte:
+   - obbligatoria: "Ho letto l'informativa privacy" (serve a mandare risultato e Piano 7 giorni);
    - facoltativa e separata: "Voglio ricevere consigli e novità G LUXE via email" (il consenso alla newsletter non può essere obbligatorio per ricevere il risultato);
    - facoltativa: "Voglio essere contattata da un'incaricata G LUXE".
    Pulsante: **"Inviami il risultato"**.
 2. Sotto, il riquadro **"Consulenza tricologica gratuita"** con il pulsante "Prenota la consulenza" (sezione 10).
-3. Dopo l'invio: "Controlla la tua email". Arriva prima l'email di **conferma dell'indirizzo**; premendo "Conferma", arriva l'email con risultato e protocollo (sezione 6). Così un indirizzo sbagliato o di un'altra persona non riceve niente e la lista resta pulita.
+3. Dopo l'invio: "Controlla la tua email". Arriva prima l'email di **conferma dell'indirizzo**; premendo "Conferma", arriva l'email con risultato e Piano 7 giorni (sezione 6). Così un indirizzo sbagliato o di un'altra persona non riceve niente e la lista resta pulita.
 4. **Se il test è partito dal link di un'incaricata** (sezione 9): in alto "Il test ti è stato consigliato da Maria R."; nell'email del risultato, il pulsante **"Scrivi a Maria su WhatsApp"** con il messaggio già pronto: "Ciao Maria, ho fatto il test del capello G LUXE: il mio profilo è Capelli ribelli. Mi consigli?".
 
 **Cosa si salva** (nel database dell'app, come gli altri contatti dal sito), quando la persona lascia l'email: email, nome, le 8 risposte, il profilo, i consensi con data, ora e testo dell'informativa, il codice dell'incaricata del link se c'era. Chi chiude la pagina senza lasciare l'email non lascia nessun dato personale: si conta solo, in forma anonima, quanti test sono stati completati.
@@ -264,14 +264,14 @@ L'email contiene anche: profilo (titolo, descrizione, consigli pratici), porosit
 
 ## 8. Riferimento indicato dal fondatore: test Kisecret
 
-Il fondatore ha indicato come riferimento `kisecretprestige.netlify.app` (visto il 10/11/2026): test di 7 domande sulla porosità del capello, con protocollo di 7 giorni e link personale per le incaricate di un'altra azienda. L'app Kisecret è del fondatore: se ne possono riusare anche i testi (10/11/2026), adattati ai prodotti G LUXE. **Adottate tutte il 10/11/2026 (T7).**
+Il fondatore ha indicato come riferimento `kisecretprestige.netlify.app` (visto il 10/11/2026): test di 7 domande sulla porosità del capello, con Piano 7 giorni e link personale per le incaricate di un'altra azienda. L'app Kisecret è del fondatore: se ne possono riusare anche i testi (10/11/2026), adattati ai prodotti G LUXE. **Adottate tutte il 10/11/2026 (T7).**
 
 | # | Idea | Dove è in questo documento |
 | --- | --- | --- |
 | R1 | Domande sul comportamento osservabile del capello | Domande 2, 3, 4 (asciugatura, umidità, tatto) e 5 (storico dell'ultimo anno) |
 | R2 | Tema e riga "perché conta" sotto ogni domanda | Sezione 3 |
 | R3 | Foto che cambia stato mentre si risponde | **Non adottata** (14/11/2026): foto fissa senza scritte (sezione 2) |
-| R4 | "Cosa significa" e protocollo di 7 giorni | Sezioni 4 e 6 |
+| R4 | "Cosa significa" e Piano 7 giorni | Sezioni 4 e 6 |
 | R5 | Link personale dell'incaricata con WhatsApp e codice QR | Sezione 9 |
 | R6 | Risultato senza registrazione | **Non adottata** (rev. 3): il risultato arriva solo via email (T6) |
 | R7 | Frase "orientamento cosmetico, non valutazione medica"; niente parole mediche | Sezione 1 |
@@ -325,7 +325,7 @@ Pulsante **"Prenota la consulenza tricologica gratuita"** alla fine del test (e 
 | T3 | Modo d'uso, tempi di posa e frequenza dei prodotti (dalle schede tecniche)? | **Deciso (10/11/2026):** dalle schede tecniche dei prodotti. Le schede non sono ancora pronte (10/11/2026): si aggiungono in seguito; fino ad allora i valori restano tra [parentesi quadre] e il test **non va online**. |
 | T4 | Quali prodotti si consigliano? | **Deciso (10/11/2026):** in base a porosità e cute grassa (tabella 4b). |
 | T5 | Le frasi sui risultati sono confermate da chi produce la linea? | **Da confermare** con chi produce la linea (10/11/2026). Senza conferma il test non va online. |
-| T6 | Il risultato si vede subito o arriva via email? | **Deciso (10/11/2026, rev. 3):** nessun risultato a schermo; risultato e protocollo arrivano via email. |
+| T6 | Il risultato si vede subito o arriva via email? | **Deciso (10/11/2026, rev. 3):** nessun risultato a schermo; risultato e Piano 7 giorni arrivano via email. |
 | T7 | Quali idee del riferimento si adottano? | **Deciso (10/11/2026):** tutte (R1–R7). |
 | T8 | Link dell'incaricata: nome e iniziale del cognome, e numero WhatsApp del profilo modificabile? | **Deciso (10/11/2026):** sì. |
 | T9 | Chi è la tricologa: dipendente G LUXE o collaboratrice esterna? (cambia chi è responsabile dei dati raccolti in consulenza) | **Deciso (10/11/2026):** dipendente G LUXE, e anche incaricata. Conseguenze nella sezione 10. |

@@ -46,7 +46,7 @@ A un certo punto ho messo insieme i pezzi della mia vita: la passione per i cape
 
 È un progetto con due anime, e io ci tengo a tutte e due.
 
-**La prima sono i prodotti.** Trattamenti per capelli pensati per funzionare insieme, come la linea Hair Botox con acido ialuronico, cheratina, collagene ed elastina. Prodotti che userei io, e che uso io. Non ti prometto miracoli: ti prometto routine semplici, ingredienti scelti con cura e risultati che puoi vedere e toccare.
+**La prima sono i prodotti.** Trattamenti per capelli pensati per funzionare insieme, come il protocollo K-HEC Longevity con acido ialuronico, cheratina, collagene ed elastina. Prodotti che userei io, e che uso io. Non ti prometto miracoli: ti prometto routine semplici, ingredienti scelti con cura e risultati che puoi vedere e toccare.
 
 **La seconda sono le persone.** G LUXE è anche un'opportunità per chi vuole costruire qualcosa di suo, con i suoi tempi, senza lasciare la famiglia in secondo piano. So cosa vuol dire partire da zero, perché l'ho fatto. E so quanto conta avere accanto qualcuno che ti guida passo dopo passo, invece di lasciarti sola.
 

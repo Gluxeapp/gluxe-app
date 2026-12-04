@@ -104,6 +104,6 @@ Il problema non è più *quante volte* lavi i capelli. È **con che cosa**: ti s
 
 > ### Uno shampoo pensato per la cute che si sporca in fretta
 >
-> Lo **Shampoo Detox G LUXE** è nato per cute e capelli che producono troppo sebo. Deterge con delicatezza senza disidratare la cute e aiuta a regolarne il sebo. Contiene provitamina B5 e aloe, alga fucus, lawsonia per dare corpo ai capelli e oli essenziali di rosmarino, menta, eucalipto, lavanda e tea tree, che lasciano una piacevole sensazione di freschezza.
+> Il **Prime Wash Detox G LUXE** è nato per cute e capelli che producono troppo sebo. Deterge con delicatezza senza disidratare la cute e aiuta a regolarne il sebo. Contiene provitamina B5 e aloe, alga fucus, lawsonia per dare corpo ai capelli e oli essenziali di rosmarino, menta, eucalipto, lavanda e tea tree, che lasciano una piacevole sensazione di freschezza.
 >
-> **[Scopri lo Shampoo Detox →](INSERIRE-QUI-INDIRIZZO-PAGINA-SHAMPOO-DETOX-DEL-SITO)**
+> **[Scopri il Prime Wash Detox →](INSERIRE-QUI-INDIRIZZO-PAGINA-SHAMPOO-DETOX-DEL-SITO)**

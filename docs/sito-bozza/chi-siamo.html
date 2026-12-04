@@ -524,7 +524,7 @@ a:hover .copertina-img { transform: scale(1.03); }
     </a>
     <nav class="menu" aria-label="Menu principale">
       <a href="index.html#prodotti">Prodotti</a>
-      <a href="index.html#routine">Routine</a>
+      <a href="protocollo-k-hec-longevity.html">Protocollo</a>
       <a href="index.html#test">Test del capello</a>
       <a href="blog.html">Blog</a>
       <a href="chi-siamo.html" aria-current="page">Chi siamo</a>
@@ -583,7 +583,7 @@ a:hover .copertina-img { transform: scale(1.03); }
         <p>A un certo punto ho messo insieme i pezzi della mia vita: la passione per i capelli, le competenze da tricologa e più di quindici anni passati ad accompagnare persone nella loro crescita.</p>
         <p class="rilievo"><strong>G LUXE è nata così.</strong></p>
         <p>È un progetto con due anime, e io ci tengo a tutte e due.</p>
-        <p class="anima"><strong>La prima sono i prodotti.</strong> Trattamenti per capelli pensati per funzionare insieme, come la linea Hair Botox con acido ialuronico, cheratina, collagene ed elastina. Prodotti che userei io, e che uso io. Non ti prometto miracoli: ti prometto routine semplici, ingredienti scelti con cura e risultati che puoi vedere e toccare.</p>
+        <p class="anima"><strong>La prima sono i prodotti.</strong> Trattamenti per capelli pensati per funzionare insieme, come il protocollo K-HEC Longevity con acido ialuronico, cheratina, collagene ed elastina. Prodotti che userei io, e che uso io. Non ti prometto miracoli: ti prometto routine semplici, ingredienti scelti con cura e risultati che puoi vedere e toccare.</p>
         <p class="anima"><strong>La seconda sono le persone.</strong> G LUXE è anche un'opportunità per chi vuole costruire qualcosa di suo, con i suoi tempi, senza lasciare la famiglia in secondo piano. So cosa vuol dire partire da zero, perché l'ho fatto. E so quanto conta avere accanto qualcuno che ti guida passo dopo passo, invece di lasciarti sola.</p>
       </section>
       <section class="capitolo">
@@ -621,7 +621,7 @@ a:hover .copertina-img { transform: scale(1.03); }
         <p class="motto">Nata per brillare</p>
         <p class="hashtag">#NataPerBrillare</p>
       </div>
-      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Linea Hair Botox</a></li><li><a href="index.html#prodotti">Shampoo Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
+      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Protocollo K-HEC Longevity</a></li><li><a href="index.html#prodotti">Prime Wash Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
       <div><h4>G LUXE</h4><ul><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="carriera.html">Diventa incaricata</a></li><li><a href="blog.html">Blog</a></li><li><a href="#inizio" data-apri="">Trova la tua incaricata</a></li></ul></div>
       <div><h4>Informazioni</h4><ul><li><a href="#inizio">Privacy</a></li><li><a href="#inizio">Cookie</a></li><li><a href="#inizio">Note legali</a></li></ul></div>
     </div>
@@ -666,7 +666,7 @@ document.addEventListener("click", async e => {
 });
 
 const velo = document.getElementById("velo"), modulo = document.getElementById("modulo"), sel = document.getElementById("m-prodotto"), esito = document.getElementById("esito");
-sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Shampoo Botox", "Shampoo Detox", "Maschera Botox", "Spray Botox 10in1", "Kit Routine Botox"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
+sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', "Prime Wash", "Prime Wash Detox", "Filler Mask", "Luxe Glow", "Protocollo K-HEC Longevity", "Luxe Ricci Perfetti"].map(p => p.startsWith("<") ? p : `<option>${p}</option>`).join("");
 let ultimo = null;
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-apri]");

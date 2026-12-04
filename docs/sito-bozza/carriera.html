@@ -284,7 +284,7 @@ button { font: inherit; cursor: pointer; }
     </a>
     <nav class="menu" aria-label="Menu principale">
       <a href="index.html#prodotti">Prodotti</a>
-      <a href="index.html#routine">Routine</a>
+      <a href="protocollo-k-hec-longevity.html">Protocollo</a>
       <a href="index.html#test">Test del capello</a>
       <a href="blog.html">Blog</a>
       <a href="chi-siamo.html">Chi siamo</a>
@@ -612,7 +612,7 @@ button { font: inherit; cursor: pointer; }
         <p class="motto">Nata per brillare</p>
         <p class="hashtag">#NataPerBrillare</p>
       </div>
-      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Linea Hair Botox</a></li><li><a href="index.html#prodotti">Shampoo Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
+      <div><h4>Prodotti</h4><ul><li><a href="index.html#prodotti">Protocollo K-HEC Longevity</a></li><li><a href="index.html#prodotti">Prime Wash Detox</a></li><li><a href="index.html#test">Test del capello</a></li></ul></div>
       <div><h4>G LUXE</h4><ul><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="#parliamone">Diventa incaricata</a></li><li><a href="blog.html">Blog</a></li><li><a href="#inizio" data-apri="">Trova la tua incaricata</a></li></ul></div>
       <div><h4>Informazioni</h4><ul><li><a href="#inizio">Privacy</a></li><li><a href="#inizio">Cookie</a></li><li><a href="#inizio">Note legali</a></li></ul></div>
     </div>
@@ -687,7 +687,7 @@ misura();
 
 // app sul telefono (dati di esempio)
 const SCHERMI = [
-  { k: "Negozio", s: "Il tuo link e i tuoi clienti", titolo: "Negozio", html: `<span class="pill">Aperto</span><div class="riga-app"><span>Il tuo link</span><span>gluxegroup.it/GL000123</span></div><div class="riga-app"><span>Ordini dei clienti</span><span>12</span></div><div class="riga-app"><span>Clienti legate a te</span><span>9</span></div><div class="riga-app"><span>Ultimo ordine</span><span>Kit Routine Botox</span></div><p class="nota-esempio">Dati di esempio</p>` },
+  { k: "Negozio", s: "Il tuo link e i tuoi clienti", titolo: "Negozio", html: `<span class="pill">Aperto</span><div class="riga-app"><span>Il tuo link</span><span>gluxegroup.it/GL000123</span></div><div class="riga-app"><span>Ordini dei clienti</span><span>12</span></div><div class="riga-app"><span>Clienti legate a te</span><span>9</span></div><div class="riga-app"><span>Ultimo ordine</span><span>Protocollo K-HEC Longevity</span></div><p class="nota-esempio">Dati di esempio</p>` },
   { k: "Carriera", s: "Qualifica, avanzamento e rete", titolo: "Carriera", html: `<span class="pill">Partner</span><div>Verso Expert</div><div class="avanzamento-app"><span style="width: 62%"></span></div><div class="riga-app"><span>Avanzamento</span><span>62%</span></div><div class="riga-app"><span>Persone nella tua rete</span><span>7</span></div><div class="riga-app"><span>Dirette attive</span><span>3</span></div><p class="nota-esempio">Dati di esempio</p>` },
   { k: "Provvigioni", s: "Maturate, disponibili, pagate", titolo: "Provvigioni", html: `<div class="riga-app"><span>Vendite online</span><span>voce per voce</span></div><div class="riga-app"><span>Qualifica</span><span>voce per voce</span></div><div class="riga-app"><span>Richiesta di pagamento</span><span>dal 3 al 6</span></div><div class="riga-app"><span>Bonifico</span><span>il 20</span></div><span class="pill">Ricevuta pronta</span><p class="nota-esempio">Esempio senza importi: ogni cifra dipende dalla tua attività</p>` },
   { k: "Test del capello", s: "Il tuo link e il codice QR", titolo: "Il mio link", html: `<div>Chi fa il test dal tuo link vede il tuo nome e ti scrive su WhatsApp con il risultato.</div><div class="qr"></div><div class="riga-app"><span>Test dal tuo link</span><span>24</span></div><span class="pill">Condividi su WhatsApp</span><p class="nota-esempio">Dati di esempio</p>` }
@@ -731,7 +731,7 @@ $("modulo-carriera").addEventListener("submit", e => {
 });
 
 // modulo "Voglio acquistare" (dalla striscia in alto)
-const PRODOTTI = ["Shampoo Botox", "Maschera Botox", "Spray Botox 10in1", "Kit Routine Botox", "Shampoo Detox"];
+const PRODOTTI = ["Prime Wash", "Filler Mask", "Luxe Glow", "Protocollo K-HEC Longevity", "Prime Wash Detox", "Luxe Ricci Perfetti"];
 const velo = $("velo"), modulo = $("modulo"), sel = $("m-prodotto"), esito = $("esito");
 sel.innerHTML = ['<option value="">Non so ancora, consigliatemi</option>', ...PRODOTTI.map(p => `<option>${p}</option>`)].join("");
 let ultimo = null;

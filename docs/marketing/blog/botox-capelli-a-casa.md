@@ -8,7 +8,7 @@
 - **Immagine per i social e Google:** ragazza allo specchio con i capelli come paglia (1600×904), testo alternativo "Una ragazza si guarda allo specchio e tocca i capelli secchi e crespi, come paglia"
 - **Immagine del passaggio 2:** infografica `immagini/applicazione-maschera-botox-lunghezze-punte.png` (1200×630)
 - **Dati strutturati:** articolo (BlogPosting) e percorso Home › Blog › articolo (BreadcrumbList)
-- **Collegamenti interni:** Kit Routine Botox (pulsante finale), Maschera Botox (nel riquadro finale), articolo "Maschera prima o dopo lo shampoo?" (Continua a leggere)
+- **Collegamenti interni:** Protocollo K-HEC Longevity (pulsante finale), Filler Mask (nel riquadro finale), articolo "Maschera prima o dopo lo shampoo?" (Continua a leggere)
 
 ---
 
@@ -128,6 +128,6 @@ Il vero problema, adesso, non è più "come si fa". È **come mantenere quel ris
 
 > ### Il tuo botox capelli a casa, pronto da usare
 >
-> Il **Kit Routine Botox G LUXE** mette insieme i tre passaggi di questo articolo: Shampoo Botox, Maschera Botox e Spray Botox 10in1. Tutti con acido ialuronico a 3 pesi molecolari, cheratina, collagene ed elastina, pensati per lavorare uno dopo l'altro. Così il risultato del primo trattamento non resta un ricordo: diventa la tua routine.
+> Il **Protocollo K-HEC Longevity G LUXE** mette insieme i tre passaggi di questo articolo: Prime Wash, Filler Mask e Luxe Glow. Tutti con acido ialuronico a 3 pesi molecolari, cheratina, collagene ed elastina, pensati per lavorare uno dopo l'altro. Così il risultato del primo trattamento non resta un ricordo: diventa la tua routine.
 >
-> **[Scopri il Kit Routine Botox →](INSERIRE-QUI-INDIRIZZO-PAGINA-KIT-ROUTINE-BOTOX-DEL-SITO)**
+> **[Scopri il Protocollo K-HEC Longevity →](INSERIRE-QUI-INDIRIZZO-PAGINA-KIT-ROUTINE-BOTOX-DEL-SITO)**
