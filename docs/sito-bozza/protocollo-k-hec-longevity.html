@@ -469,7 +469,7 @@ button { font: inherit; cursor: pointer; }
             <summary>Cosa contiene</summary>
             <div class="corpo">
               <ul>
-                <li>Prime Wash · 250 ml</li>
+                <li><a href="prime-wash.html">Prime Wash</a> · 250 ml</li>
                 <li><a href="filler-mask.html">Filler Mask</a> · vasetto in vetro ambrato da 250 ml</li>
                 <li>Luxe Glow · 150 ml</li>
                 <li>Pochette G LUXE</li>
@@ -667,7 +667,7 @@ elenco.innerHTML = altri.map(p => `
   <article class="prodotto">
     <div class="vetrina">${FOTO_PRODOTTI[p.nome] ? `<img class="foto-prodotto" src="${FOTO_PRODOTTI[p.nome]}" alt="${p.nome} G LUXE">` : sagoma(p.forma)}</div>
     <div class="info">
-      <h3>${p.nome === "Filler Mask" ? '<a href="filler-mask.html" style="color:inherit;text-decoration:none">Filler Mask</a>' : p.nome}</h3>
+      <h3>${({ "Filler Mask": "filler-mask.html", "Prime Wash": "prime-wash.html" })[p.nome] ? `<a href="${({ "Filler Mask": "filler-mask.html", "Prime Wash": "prime-wash.html" })[p.nome]}" style="color:inherit;text-decoration:none">${p.nome}</a>` : p.nome}</h3>
       <p class="breve">${p.breve}</p>
       <div class="prezzo-area"><button type="button" class="link-sotto" data-prezzo="${p.prezzo}">Scopri il prezzo</button></div>
       <button type="button" class="btn btn-nero" data-apri="${p.nome}">Voglio acquistare</button>
