@@ -398,6 +398,8 @@ button { font: inherit; cursor: pointer; }
 .costo b { font-family: var(--f-titoli); font-size: 22px; font-weight: 600; }
 .costo .importo { font-family: var(--f-titoli); font-size: 26px; font-weight: 600; color: var(--oro-scuro); font-variant-numeric: lining-nums tabular-nums; text-align: right; }
 .costo p { grid-column: 1 / -1; font-size: 13px; color: var(--testo-tenue); }
+.contenuto-kit { grid-column: 1 / -1; margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 14px; }
+.contenuto-kit li::before { content: "✓ "; color: var(--oro-scuro); }
 .storie { display: grid; gap: 14px; align-content: start; }
 .storia { background: var(--nero); color: var(--su-nero); padding: 26px; display: grid; gap: 12px; }
 .storia blockquote { margin: 0; font-family: var(--f-titoli); font-style: italic; font-size: 24px; line-height: 1.25; }
@@ -545,8 +547,8 @@ button { font: inherit; cursor: pointer; }
         <span class="etichetta">Trasparenza</span>
         <h2>Quanto costa iniziare</h2>
         <div class="costi">
-          <div class="costo"><b>Start kit</b><span class="importo">59,90 €</span><p>Una volta sola, all'iscrizione. Sono prodotti G LUXE da usare e far provare.</p></div>
-          <div class="costo"><b>Licenza dell'app</b><span class="importo">29,90 €</span><p>All'anno, dal secondo anno: il primo anno è compreso nello start kit.</p></div>
+          <div class="costo"><b>Start kit</b><span class="importo">69,90 €</span><p>Una volta sola, all'iscrizione. Comprende:</p><ul class="contenuto-kit"><li>Prodotti G LUXE</li><li>Borsa G LUXE</li><li>Materiale formativo e dimostrativo</li></ul></div>
+          <div class="costo"><b>Licenza dell'app</b><span class="importo">Inclusa</span><p>Compresa nello start kit.</p></div>
           <div class="costo"><b>Spedizione</b><span class="importo">6,90 €</span><p>Per ogni ordine.</p></div>
         </div>
       </div>
