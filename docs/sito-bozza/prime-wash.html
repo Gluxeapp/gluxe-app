@@ -506,8 +506,8 @@ button { font: inherit; cursor: pointer; }
       </div>
       <div class="invito-box scuro">
         <span class="etichetta">Gratuita</span>
-        <h2>Parla con la nostra tricologa</h2>
-        <p>15 minuti al telefono con una tricologa G LUXE, per scegliere la routine giusta.</p>
+        <h2>Parla con la nostra tecnica tricologa</h2>
+        <p>15 minuti al telefono con una tecnica tricologa G LUXE, per scegliere la routine giusta.</p>
         <button type="button" class="btn btn-bordo" id="apri-consulenza">Prenota la consulenza</button>
       </div>
     </div>
@@ -560,8 +560,8 @@ button { font: inherit; cursor: pointer; }
 <div class="velo" id="velo-consulenza" hidden>
   <form class="finestra" id="modulo-consulenza" novalidate>
     <button type="button" class="chiudi" id="chiudi-consulenza">Chiudi</button>
-    <div><span class="etichetta">Consulenza tricologica gratuita</span><h2>Parla con la nostra tricologa</h2></div>
-    <p>Una nostra tricologa ti chiama al numero che indichi, nella fascia oraria che scegli. La consulenza dura 15 minuti, è gratuita e senza impegno.</p>
+    <div><span class="etichetta">Consulenza gratuita con la tecnica tricologa</span><h2>Parla con la nostra tecnica tricologa</h2></div>
+    <p>Una nostra tecnica tricologa ti chiama al numero che indichi, nella fascia oraria che scegli. La consulenza dura 15 minuti, è gratuita e senza impegno.</p>
     <p class="esito" id="c-allegato" hidden></p>
     <div class="campi">
       <div class="campo"><label for="c-nome">Nome</label><input id="c-nome" autocomplete="given-name" required></div>
@@ -570,7 +570,7 @@ button { font: inherit; cursor: pointer; }
       <div class="campo"><label for="c-email">Email</label><input id="c-email" type="email" autocomplete="email" required></div>
       <div class="campo largo"><label for="c-fascia">Quando preferisci essere richiamata</label><select id="c-fascia"><option>Mattina (9–13)</option><option>Pomeriggio (14–18)</option><option>Sera (18–20)</option></select></div>
     </div>
-    <p class="nota-salute">Non scrivere qui informazioni sulla salute: ne parlerai direttamente con la tricologa.</p>
+    <p class="nota-salute">Non scrivere qui informazioni sulla salute: ne parlerai direttamente con la tecnica tricologa.</p>
     <label class="consenso"><input type="checkbox" id="c-privacy" required><span>Ho letto l&#39;informativa privacy.</span></label>
     <button class="btn btn-oro" type="submit">Richiedi la consulenza</button>
     <div class="esito" id="esito-consulenza" hidden></div>
@@ -678,7 +678,7 @@ moduloC.addEventListener("submit", e => {
   e.preventDefault();
   esitoC.hidden = false;
   esitoC.textContent = moduloC.checkValidity()
-    ? "Bozza: qui la richiesta arriverebbe alla sede, che la assegna a una delle tricologhe. Nessun dato è stato inviato."
+    ? "Bozza: qui la richiesta arriverebbe alla sede, che la assegna a una delle tecniche tricologhe. Nessun dato è stato inviato."
     : "Compila nome, cognome, telefono ed email e spunta l'informativa privacy.";
 });
 </script>
