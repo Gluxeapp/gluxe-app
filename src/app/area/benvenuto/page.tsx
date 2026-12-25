@@ -28,7 +28,7 @@ async function Contenuto() {
       <Scheda className="mt-6">
         <p className="font-titoli text-xl text-oro-chiaro">Ultimo passo: lo start kit</p>
         <p className="mt-2 text-sm text-testo-tenue">
-          Il tuo account si attiva con il pagamento dello start kit (carta, PayPal o Klarna).
+          Il tuo account si attiva con il pagamento dello start kit (carta o PayPal).
         </p>
       </Scheda>
       <Link href="/area/start-kit" className="mt-6 block rounded-lg bg-oro py-3 font-semibold text-nero">

@@ -15,7 +15,7 @@ import { configurazionePagamenti, stripe } from "./stripe";
 /**
  * Pagamenti degli ordini con Stripe Checkout (pagina di pagamento ospitata da Stripe:
  * i dati della carta non passano mai dal nostro server).
- * I metodi offerti (carta, PayPal, Klarna) sono quelli della configurazione STRIPE_CONFIGURAZIONE_PAGAMENTI.
+ * I metodi offerti (carta e PayPal; niente Klarna, decisione 38) sono quelli della configurazione STRIPE_CONFIGURAZIONE_PAGAMENTI.
  */
 
 const MINUTI_SESSIONE = 30;

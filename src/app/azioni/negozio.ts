@@ -250,7 +250,7 @@ export async function preparaOrdinePerCliente(_: EsitoModulo, formData: FormData
     oggetto: "G LUXE: il tuo ordine è pronto da pagare",
     testo:
       `Ciao ${creato.nome},\n\nla tua consulente G LUXE ${incaricato.nome} ha preparato il tuo ordine. ` +
-      `Controllalo e paga in sicurezza (carta, PayPal o Klarna) da qui:\n${link}\n\nIl link vale ${24} ore.\n\nG LUXE`,
+      `Controllalo e paga in sicurezza (carta o PayPal) da qui:\n${link}\n\nIl link vale ${24} ore.\n\nG LUXE`,
   });
   revalidatePath("/area/negozio");
   return { ok: true, messaggio: "Ordine pronto: abbiamo mandato il link al cliente via email. Puoi anche girarglielo tu.", valori: { link } };

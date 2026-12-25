@@ -27,14 +27,14 @@ Lo scopo: far **riordinare** chi ha già comprato e alzare il valore degli ordin
 
 | Caso | Calcolo |
 | --- | --- |
-| Prima attivazione | Kit Routine Botox 106,90 € → più di 99 € → VIP per 12 mesi dal pagamento. Questo ordine è a prezzo pieno. |
-| Ordine VIP | Kit Routine Botox: 106,90 × 85% = **90,87 €** → 74,48 € IVA esclusa → **59,58 punti** → provvigione online **29,79 €** (a prezzo pieno: 70,10 punti, 35,05 €). |
+| Prima attivazione | Protocollo K-HEC Longevity 99,90 € → più di 99 € → VIP per 12 mesi dal pagamento. Questo ordine è a prezzo pieno. |
+| Ordine VIP | Protocollo K-HEC Longevity: 99,90 × 85% = **84,92 €** → 69,61 € IVA esclusa → **51 punti** (60 scritti a mano − 15%) → provvigione online **25,50 €** (a prezzo pieno: 60 punti, 30,00 €). |
 | Prodotto con punti a mano | Prodotto con 15,00 punti scritti a mano → con lo sconto VIP **12,75 punti**. |
 | Rinnovo riuscito | Shampoo Botox + Maschera Botox + Spray Botox = 108,70 € a listino → la VIP paga 92,41 € → **rinnova**. |
 | Rinnovo non riuscito | Shampoo Botox + Maschera Botox = 73,80 € a listino → non rinnova (ordine comunque scontato). |
 | Promozione | Shampoo in promozione a 27,90 €: la VIP paga 27,90 €, come tutte. Per i 99 € conta 27,90 €. |
 
-Arrotondamento come in tutto il progetto: prezzo VIP per unità al centesimo (106,90 × 0,85 = 90,865 → 90,87), poi IVA esclusa e punti per unità.
+Arrotondamento come in tutto il progetto: prezzo VIP per unità al centesimo (99,90 × 0,85 = 84,915 → 84,92), poi IVA esclusa e punti per unità.
 
 ---
 
@@ -97,19 +97,19 @@ Il negozio oggi accetta clienti ospiti riconosciuti dall'email. Mostrare "sei VI
 
 ### 4.1 Chi paga lo sconto
 
-Lo sconto riduce l'incasso, e quindi anche i punti e i compensi. Esempio con il Kit Routine Botox, con i **costi veri dei prodotti** comunicati dal fondatore il 23/11/2026 (shampoo 3,83 € + maschera 4,70 € + spray 4,60 € = 13,13 € IVA esclusa; la pochette del kit non è compresa):
+Lo sconto riduce l'incasso, e quindi anche i punti e i compensi. Esempio con il Protocollo K-HEC Longevity a 99,90 € (prezzi, punti e costi ricalcolati il 25/12/2026), con i **costi veri** comunicati dal fondatore: Prime Wash 3,83 € + Filler Mask 4,70 € + Luxe Glow 4,60 € + scatola 2,10 € = 15,23 € IVA esclusa (la pochette non è compresa):
 
 | | Prezzo pieno | Prezzo VIP | Differenza |
 | --- | --- | --- | --- |
-| Pagato dalla cliente | 106,90 € | 90,87 € | −16,03 € (IVA compresa) |
-| Incasso IVA esclusa | 87,62 € | 74,48 € | −13,14 € |
-| Compensi alla rete | 53,80 € | 45,73 € | −8,07 € (61% dello sconto) |
-| di cui provvigione online dell'incaricata | 35,05 € | 29,79 € | −5,26 € |
-| Commissione Stripe | 1,96 € | 1,72 € | −0,24 € |
-| Costo dei prodotti | 13,13 € | 13,13 € | uguale |
-| **Margine azienda** | **18,73 €** (21%) | **13,90 €** (19%) | **−4,83 €** (37% dello sconto) |
+| Pagato dalla cliente | 99,90 € | 84,92 € | −14,98 € (IVA compresa) |
+| Incasso IVA esclusa | 81,89 € | 69,61 € | −12,28 € |
+| Compensi alla rete | 46,26 € | 39,32 € | −6,94 € (57% dello sconto) |
+| di cui provvigione online dell'incaricata | 30,00 € | 25,50 € | −4,50 € |
+| Commissione Stripe | 1,85 € | 1,63 € | −0,22 € |
+| Costo dei prodotti e della scatola | 15,23 € | 15,23 € | uguale |
+| **Margine azienda** | **18,55 €** (23%) | **13,43 €** (19%) | **−5,12 €** (42% dello sconto) |
 
-Su 13,14 € di sconto (IVA esclusa), **circa 6 su 10 li paga la rete**, perché i punti seguono il prezzo, e **circa 4 su 10 l'azienda**. Il costo del prodotto invece resta uguale.
+Su 12,28 € di sconto (IVA esclusa), **circa 6 su 10 li paga la rete**, perché i punti seguono il prezzo, e **circa 4 su 10 l'azienda**. Il costo del prodotto invece resta uguale.
 
 ### 4.2 Prodotto per prodotto, con i costi veri
 
@@ -117,23 +117,24 @@ Margine dell'azienda su un ordine dal negozio con un solo prodotto (compensi com
 
 | Prodotto | Costo (IVA esclusa) | Costo sul prezzo IVA esclusa | Margine a prezzo pieno | Prezzo VIP | Margine VIP | La VIP deve comprare, per pareggiare |
 | --- | --- | --- | --- | --- | --- | --- |
-| Shampoo Botox 33,90 € | 3,83 € | 13,8% | 6,02 € (22%) | 28,82 € | 4,49 € (19%) | 1,34 volte |
-| Maschera Botox 39,90 € | 4,70 € | 14,4% | 6,98 € (21%) | 33,92 € | 5,16 € (19%) | 1,35 volte |
-| Spray Botox 10in1 34,90 € | 4,60 € | 16,1% | 5,55 € (19%) | 29,67 € | 3,99 € (16%) | 1,39 volte |
-| Shampoo Detox 32,90 € | 4,00 € | 14,8% | 5,55 € (21%) | 27,97 € | 4,08 € (18%) | 1,36 volte |
-| Kit Routine Botox 106,90 € | 13,13 € + pochette | 15,0% | 18,73 € (21%) | 90,87 € | 13,90 € (19%) | 1,35 volte |
+| Prime Wash 33,90 € | 3,83 € | 13,8% | 6,20 € (22%) | 28,82 € | 4,64 € (20%) | 1,34 volte |
+| Filler Mask 39,90 € | 4,70 € | 14,4% | 7,09 € (22%) | 33,92 € | 5,27 € (19%) | 1,35 volte |
+| Luxe Glow 34,90 € | 4,60 € | 16,1% | 5,84 € (20%) | 29,67 € | 4,22 € (17%) | 1,38 volte |
+| Luxe Ricci Perfetti 34,90 € | 3,80 € | 13,3% | 6,64 € (23%) | 29,67 € | 5,02 € (21%) | 1,32 volte |
+| Prime Wash Detox 33,90 € | 4,00 € | 14,4% | 6,03 € (22%) | 28,82 € | 4,47 € (19%) | 1,35 volte |
+| Protocollo K-HEC Longevity 99,90 € | 15,23 € (scatola compresa) + pochette | 18,6% | 18,55 € (23%) | 84,92 € | 13,43 € (19%) | 1,38 volte |
 
-**Verdetto: il 15% è sostenibile.** I prodotti costano tra il 14% e il 16% del prezzo IVA esclusa. Con lo sconto VIP ogni ordine resta in guadagno (16–19% dell'incasso) e nessun prodotto va in perdita. Per guadagnare quanto prima, basta che una VIP compri circa **un terzo in più** di quanto comprerebbe senza lo status.
+**Verdetto: il 15% è sostenibile.** I prodotti costano tra il 13% e il 19% del prezzo IVA esclusa. Con lo sconto VIP ogni ordine resta in guadagno (17–21% dell'incasso) e nessun prodotto va in perdita. Per guadagnare quanto prima, basta che una VIP compri circa **un terzo in più** di quanto comprerebbe senza lo status.
 
-Esempio in un anno: una cliente che senza VIP comprerebbe 2 Kit lascia 37,46 €. Da VIP: il primo Kit a prezzo pieno (18,73 €) più 2 Kit VIP (27,80 €) fanno **46,53 €**. Con un solo Kit VIP (32,63 €) l'azienda guadagna meno di prima (−4,83 €).
+Esempio in un anno: una cliente che senza VIP comprerebbe 2 Protocolli lascia 37,10 €. Da VIP: il primo Protocollo a prezzo pieno (18,55 €) più 2 Protocolli VIP (26,86 €) fanno **45,41 €**. Con un solo Protocollo VIP (31,98 €) l'azienda guadagna meno di prima (−5,12 €).
 
-**Non sono ancora compresi** e abbassano il margine: costo vero della spedizione rispetto ai 6,90 € pagati dalla cliente, imballo, magazzino, commissioni più alte di Klarna e PayPal, pochette del kit. Nei mesi con generazioni pagate (Leader con linee forti) e bonus dei Leader Fondatori, i compensi salgono fino a circa 7 punti percentuali dei punti. Anche nel caso peggiore, però, il Kit VIP resta in guadagno: circa 9,70 € prima di questi costi.
+**Non sono ancora compresi** e abbassano il margine: costo vero della spedizione rispetto ai 6,90 € pagati dalla cliente, imballo, magazzino, commissioni più alte di PayPal (3,60% + 0,45 €: sul Protocollo l'utile scende a 16,11 €, VIP 11,30 €), pochette del kit. Nei mesi con generazioni pagate (Leader con linee forti) e bonus dei Leader Fondatori, i compensi salgono fino a circa 7 punti percentuali dei punti. Anche nel caso peggiore, però, il Protocollo VIP resta in guadagno: circa 9,86 € prima di questi costi.
 
-**Il prodotto più stretto è lo Spray** (16% di margine VIP). Se un giorno si volesse ridurre il rischio, è il primo candidato da tenere fuori dallo sconto o da mettere in promozione.
+**Il prodotto più stretto è Luxe Glow** (17% di margine VIP). Se un giorno si volesse ridurre il rischio, è il primo candidato da tenere fuori dallo sconto o da mettere in promozione.
 
 ### 4.3 I benefici
 
-- **Ordini più grandi subito:** la soglia dei 99 € spinge ad aggiungere un prodotto. Chi comprerebbe Shampoo + Maschera (73,80 €) e aggiunge lo Spray (108,70 €) lascia all'azienda circa **+5,90 €** di margine su quell'ordine (da 13,36 € a 19,28 €, con i costi veri). Questo primo ordine è a prezzo pieno.
+- **Ordini più grandi subito:** la soglia dei 99 € spinge ad aggiungere un prodotto. Chi comprerebbe Shampoo + Maschera (73,80 €) e aggiunge lo Spray (108,70 €) lascia all'azienda circa **+6,20 €** di margine su quell'ordine (da 13,64 € a 19,84 €, con i costi veri). Questo primo ordine è a prezzo pieno.
 - **Riordini:** 12 mesi di sconto sono un motivo forte per tornare dalla stessa incaricata, e il rinnovo da 99 € spinge un ordine grande almeno una volta l'anno.
 - **Rete:** l'incaricata guadagna il 15% in meno sul singolo ordine VIP, ma su clienti che ordinano di più e più spesso. La pagina "Negozio" le mostra chi è VIP e quando scade (motivo per ricontattarla, con il consenso della cliente).
 - **Verso l'incaricata:** lo sconto VIP (15%) resta molto sotto quello delle incaricate (40%). Diventare incaricata resta la scelta più conveniente per chi compra tanto.

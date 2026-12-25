@@ -79,7 +79,7 @@ export function ModuloRegistrazione({ prezzoKit }: { prezzoKit?: string }) {
 
       <Avviso>
         Per completare la registrazione è previsto l&apos;acquisto dello <strong>start kit{prezzoKit && ` (${prezzoKit})`}</strong>. Dopo aver
-        inviato i dati lo paghi online (carta, PayPal o Klarna): con il pagamento il tuo account si attiva.
+        inviato i dati lo paghi online (carta o PayPal): con il pagamento il tuo account si attiva.
       </Avviso>
 
       <div>

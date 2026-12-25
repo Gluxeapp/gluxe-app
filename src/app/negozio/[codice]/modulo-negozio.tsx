@@ -6,6 +6,7 @@ import { ordinaDalNegozio } from "@/app/azioni/negozio";
 import type { FraseVip } from "@/app/azioni/vip";
 import { FraseVipCarrello } from "@/components/frase-vip";
 import { Avviso, Campo, Pulsante, type EsitoModulo } from "@/components/ui";
+import { FRASE_RATE_PAYPAL } from "@/lib/testi-pagamento";
 
 type Prodotto = {
   id: string;
@@ -130,8 +131,8 @@ export function ModuloNegozio({ codice, prodotti, spedizione, fraseVip }: { codi
       </div>
 
       <div className="rounded-xl border border-bordo bg-superficie p-4 text-sm text-testo-tenue">
-        Spedizione {spedizione} per ogni ordine. Il totale esatto lo vedi nella pagina di pagamento sicura (carta, PayPal o
-        Klarna), prima di confermare.
+        Spedizione {spedizione} per ogni ordine. Il totale esatto lo vedi nella pagina di pagamento sicura (carta o PayPal), prima di confermare.{" "}
+        {FRASE_RATE_PAYPAL}
       </div>
 
       <Pulsante type="submit" disabled={inCorso}>

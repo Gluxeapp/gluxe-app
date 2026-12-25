@@ -8,6 +8,7 @@ import { CampiSpedizione } from "@/app/area/ordini/campi-spedizione";
 import { SceltaProdotti, type ProdottoVetrina } from "@/components/scelta-prodotti";
 import { Avviso, Campo, Pulsante, PulsanteSecondario, type EsitoModulo } from "@/components/ui";
 import type { Spedizione } from "@/lib/ordini";
+import { FRASE_RATE_PAYPAL } from "@/lib/testi-pagamento";
 
 /** Carrello del profilo cliente: prodotti, indirizzo (quello salvato è proposto), codice consulente al primo acquisto. */
 export function ModuloCarrello({
@@ -47,8 +48,8 @@ export function ModuloCarrello({
         />
       )}
       <div className="rounded-xl border border-bordo bg-superficie p-4 text-sm text-testo-tenue">
-        Spedizione {spedizione} per ogni ordine. Il totale esatto lo vedi nella pagina di pagamento sicura (carta, PayPal o Klarna), prima di
-        confermare.
+        Spedizione {spedizione} per ogni ordine. Il totale esatto lo vedi nella pagina di pagamento sicura (carta o PayPal), prima di confermare.{" "}
+        {FRASE_RATE_PAYPAL}
       </div>
       <Pulsante type="submit" disabled={inCorso}>
         {inCorso ? "Un momento…" : "Vai al pagamento"}
