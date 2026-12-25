@@ -22,7 +22,7 @@ export function segretoWebhook(): string {
 }
 
 /**
- * Configurazione dei metodi di pagamento offerti negli ordini (solo carta, Klarna e PayPal),
+ * Configurazione dei metodi di pagamento offerti negli ordini (solo carta e PayPal),
  * creata con `npm run stripe:metodi` (STRIPE_CONFIGURAZIONE_PAGAMENTI, codice pmc_…).
  */
 export function configurazionePagamenti(): string {

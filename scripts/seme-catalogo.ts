@@ -20,7 +20,7 @@ const prodotti: Prodotto[] = [
     nome: "Protocollo K-HEC Longevity",
     linea: "K-HEC Longevity",
     descrizione: "Prime Wash + Filler Mask + Luxe Glow + pochette G LUXE",
-    prezzo: 10690,
+    prezzo: 9990,
     ordine: 0,
   },
   { codice: "HB-SH", nome: "Prime Wash", linea: "K-HEC Longevity", prezzo: 3390, foto: "shampoo-hair-botox.png", ordine: 10 },

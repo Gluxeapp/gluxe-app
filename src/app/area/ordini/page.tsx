@@ -5,12 +5,13 @@ import { richiediIncaricataOperativa } from "@/lib/accesso";
 import { formattaEuro, formatta } from "@/lib/denaro";
 import { dataItaliana } from "@/lib/dati-incaricato";
 import { ETICHETTE_STATO, numeroOrdine, ordiniDellIncaricata } from "@/lib/ordini";
+import { FRASE_RATE_PAYPAL } from "@/lib/testi-pagamento";
 import { EtichettaStato } from "@/components/etichetta-stato";
 
 export default function Ordini() {
   return (
     <>
-      <Titolo sottotitolo="Paghi con carta, PayPal o Klarna. Spedizione 6,90 € a ordine.">Ordini</Titolo>
+      <Titolo sottotitolo={`Paghi con carta o PayPal. Spedizione 6,90 € a ordine. ${FRASE_RATE_PAYPAL}`}>Ordini</Titolo>
       <Link href="/area/ordini/nuovo" className="mb-6 block rounded-lg bg-oro py-3 text-center font-semibold text-nero">
         Nuovo ordine
       </Link>

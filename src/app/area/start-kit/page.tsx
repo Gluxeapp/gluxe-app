@@ -53,7 +53,7 @@ async function Contenuto() {
         </dl>
         <p className="mt-4 text-xs leading-relaxed text-testo-tenue">
           Con il pagamento il tuo account si attiva: dall&apos;ordine successivo hai lo sconto del 40% e il tuo negozio
-          online. Paghi con carta, PayPal o Klarna sulla pagina sicura di Stripe.
+          online. Paghi con carta o PayPal sulla pagina sicura di Stripe.
         </p>
       </Scheda>
       {pagamentiAttivi() ? (

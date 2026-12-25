@@ -60,7 +60,7 @@ async function Contenuto() {
               <Avviso>Il pagamento online sarà attivo a breve.</Avviso>
             )}
             <p className="mt-2 text-xs text-testo-tenue">
-              {prezzo} IVA inclusa, con carta, PayPal o Klarna. Il rinnovo non dà punti: l&apos;importo va all&apos;azienda.
+              {prezzo} IVA inclusa, con carta o PayPal. Il rinnovo non dà punti: l&apos;importo va all&apos;azienda.
             </p>
           </div>
         )}

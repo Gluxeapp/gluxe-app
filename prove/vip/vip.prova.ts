@@ -58,7 +58,7 @@ test("Cliente VIP: attivazione, prezzo VIP, rinnovo, revoca e registro", async (
       expect(riga).toMatchObject({ tipoPrezzo: "listino_vip", listinoUnitarioIvato: kit.prezzoListino });
       expect(riga.prezzoUnitarioIvato).toBe((kit.prezzoListino * 8500n + 5000n) / 10000n);
       expect(riga.provvigioneUnitaria * 2n - riga.puntiUnitari).toBeLessThanOrEqual(1n);
-      // 106,90 € a listino: rinnova, con l'email di rinnovo e la nuova scadenza.
+      // Protocollo (99,90 € a listino): rinnova, con l'email di rinnovo e la nuova scadenza.
       const rinnovo = await registraVipDelPagamento(tx, secondo, new Date());
       expect(rinnovo?.oggetto).toMatch(/rinnovato/);
       expect(rinnovo?.testo).toMatch(/rinnovato fino al \d{2}\/\d{2}\/\d{4}/);

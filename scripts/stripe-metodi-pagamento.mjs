@@ -1,12 +1,12 @@
 // Crea (o aggiorna) su Stripe la configurazione dei metodi di pagamento usata dagli ordini G LUXE:
-// solo carta (con Apple Pay e Google Pay, che sono pagamenti con carta), Klarna e PayPal.
+// solo carta (con Apple Pay e Google Pay, che sono pagamenti con carta) e PayPal. Klarna è escluso (decisione 38).
 // La configurazione predefinita dell'account Stripe non viene toccata.
 // Uso: npm run stripe:metodi            (chiavi di prova di .env.local)
 // Poi mettere il codice pmc_… stampato in STRIPE_CONFIGURAZIONE_PAGAMENTI.
 import Stripe from "stripe";
 
 const NOME = "G LUXE ordini";
-const AMMESSI = new Set(["card", "apple_pay", "google_pay", "klarna", "paypal"]);
+const AMMESSI = new Set(["card", "apple_pay", "google_pay", "paypal"]);
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 const { data } = await stripe.paymentMethodConfigurations.list({ limit: 100 });
