@@ -21,13 +21,16 @@
 @font-face { font-family: "Cormorant Garamond"; src: url("/cormorant-garamond.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 * { box-sizing: border-box; margin: 0; }
 html { background: #000; }
-body { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 32px 24px; background: #000; color: #f2d593; }
-main { text-align: center; }
+body { min-height: 100vh; min-height: 100svh; display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center; gap: 32px; padding: 32px 24px 28px; background: #000; color: #f2d593; }
+main, footer { text-align: center; }
 img { display: block; width: min(84vw, 620px, 105vh); height: auto; margin: 0 auto; }
-p { margin-top: clamp(36px, 7vh, 72px); font: 500 clamp(27px, 3.4vw, 42px)/1.25 "Cormorant Garamond", Georgia, serif; text-wrap: balance; }
+main p { margin-top: clamp(36px, 7vh, 72px); font: 500 clamp(27px, 3.4vw, 42px)/1.25 "Cormorant Garamond", Georgia, serif; text-wrap: balance; }
+footer { font: 500 16px/1.5 "Cormorant Garamond", Georgia, serif; color: #c9a45a; font-variant-numeric: lining-nums; }
+footer span { display: block; }
+@media (min-width: 700px) { footer span { display: inline; } footer span + span::before { content: "· "; } }
 @media (prefers-reduced-motion: no-preference) {
-  img, p { animation: appare 1.4s ease-out both; }
-  p { animation-delay: .5s; }
+  img, main p, footer { animation: appare 1.4s ease-out both; }
+  main p, footer { animation-delay: .5s; }
   @keyframes appare { from { opacity: 0; } }
 }
 </style>
@@ -37,5 +40,6 @@ p { margin-top: clamp(36px, 7vh, 72px); font: 500 clamp(27px, 3.4vw, 42px)/1.25 
 <h1 style="font-size:0"><img src="/logo.webp" width="1400" height="688" alt="G LUXE, nata per brillare"></h1>
 <p>Tieniti forte, stiamo arrivando!</p>
 </main>
+<footer><span>G Luxe S.r.l.s.</span> <span>Via Carmignano 71/1, 81024 Maddaloni (CE)</span> <span>P. IVA 04995890615</span></footer>
 </body>
 </html>
