@@ -4,7 +4,7 @@ import { useState } from "react";
 import { PulsanteSecondario } from "@/components/ui";
 
 /** Link del negozio con i pulsanti "Copia" e, sul telefono, "Condividi". */
-export function CondividiLink({ link }: { link: string }) {
+export function CondividiLink({ link, titolo = "Il mio negozio G LUXE", apri = "Apri il negozio" }: { link: string; titolo?: string; apri?: string }) {
   const [copiato, setCopiato] = useState(false);
   const puoCondividere = typeof navigator !== "undefined" && "share" in navigator;
 
@@ -28,13 +28,13 @@ export function CondividiLink({ link }: { link: string }) {
         {puoCondividere && (
           <PulsanteSecondario
             type="button"
-            onClick={() => navigator.share({ title: "Il mio negozio G LUXE", url: link }).catch(() => undefined)}
+            onClick={() => navigator.share({ title: titolo, url: link }).catch(() => undefined)}
           >
             Condividi
           </PulsanteSecondario>
         )}
         <a href={link} target="_blank" rel="noreferrer" className="rounded-lg px-4 py-2 text-sm text-testo-tenue underline">
-          Apri il negozio
+          {apri}
         </a>
       </div>
     </div>

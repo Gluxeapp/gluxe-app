@@ -61,6 +61,7 @@ export async function catalogoNegozio() {
       const promozione = promo.get(prodotto.id);
       return {
         id: prodotto.id,
+        codice: prodotto.codice,
         nome: prodotto.nome,
         linea: prodotto.linea,
         formato: prodotto.formato,

@@ -111,6 +111,21 @@ export const storicoSponsor = app.table(
   (t) => [index("storico_sponsor_incaricato").on(t.incaricatoId)],
 );
 
+/**
+ * Chiavi dei siti esterni che parlano con l'app (Fase 8, /api/v1). Della chiave si salva solo l'impronta; della firma
+ * solo la metà pubblica: chi leggesse il database non potrebbe spacciarsi per il sito.
+ */
+export const chiaviApi = app.table("chiavi_api", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  nome: text("nome").notNull(),
+  impronta: text("impronta").notNull().unique(),
+  chiavePubblica: text("chiave_pubblica").notNull(),
+  creataDa: uuid("creata_da").references(() => utenti.id),
+  creatoIl: creatoIl(),
+  ultimoUsoIl: timestamp("ultimo_uso_il", { withTimezone: true }),
+  revocataIl: timestamp("revocata_il", { withTimezone: true }),
+});
+
 export const richiesteContatto = app.table("richieste_contatto", {
   id: uuid("id").primaryKey().defaultRandom(),
   nome: text("nome").notNull(),
@@ -124,14 +139,31 @@ export const richiesteContatto = app.table("richieste_contatto", {
   gestitaIl: timestamp("gestita_il", { withTimezone: true }),
   /**
    * "incaricata": chi vuole diventare incaricata e non ha uno sponsor; "cliente": cliente registrato senza consulente
-   * (decisione 32); "candidatura": cliente con profilo che chiede di diventare incaricata da "Guadagna con G LUXE".
+   * (decisione 32); "candidatura": cliente con profilo che chiede di diventare incaricata da "Guadagna con G LUXE";
+   * "acquisto": "Voglio acquistare" dal sito vetrina (decisione 39).
    */
   tipo: text("tipo").notNull().default("incaricata"),
   /** Messaggio facoltativo di chi si candida (le note restano alla sede). */
   messaggio: text("messaggio"),
   clienteId: uuid("cliente_id").references((): AnyPgColumn => clienti.id),
+  /** Solo per i contatti arrivati da un sito esterno: quale sito e il numero dell'invio (contro i doppioni). */
+  chiaveApiId: uuid("chiave_api_id").references(() => chiaviApi.id),
+  invioId: uuid("invio_id"),
+  prodottoId: uuid("prodotto_id").references((): AnyPgColumn => prodotti.id),
+  /**
+   * Incaricata del link personale (dal_link) o scelta dalla sede. È solo una segnalazione: il cliente si lega
+   * con il primo acquisto (decisione 39).
+   */
+  incaricatoId: uuid("incaricato_id").references(() => incaricati.id),
+  dalLink: boolean("dal_link").notNull().default(false),
+  /** Consenso a essere ricontattata e versione dell'informativa mostrata dal sito. */
+  consensoIl: timestamp("consenso_il", { withTimezone: true }),
+  informativa: text("informativa"),
   creatoIl: creatoIl(),
-});
+}, (t) => [
+  uniqueIndex("richieste_contatto_invio").on(t.chiaveApiId, t.invioId),
+  index("richieste_contatto_incaricato").on(t.incaricatoId, t.creatoIl),
+]);
 
 /** Sessioni di accesso. Nel cookie c'è un codice casuale; qui ne salviamo solo l'impronta (hash). */
 export const sessioni = app.table(

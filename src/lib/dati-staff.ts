@@ -2,7 +2,7 @@ import "server-only";
 import { and, count, desc, eq, gte, ilike, or, sql } from "drizzle-orm";
 import { alias } from "drizzle-orm/pg-core";
 import { db } from "@/db";
-import { clienti, incaricati, registroModifiche, richiesteContatto, storicoSponsor, utenti } from "@/db/schema";
+import { clienti, incaricati, prodotti, registroModifiche, richiesteContatto, storicoSponsor, utenti } from "@/db/schema";
 import { richiediStaff } from "./accesso";
 
 /** Tutte le funzioni qui controllano da sole che chi chiede sia dello staff con il ruolo giusto. */
@@ -106,17 +106,25 @@ export async function schedaIncaricato(id: string) {
 export async function elencoRichieste() {
   await richiediStaff(["amministrazione"]);
   const gestore = alias(utenti, "gestore");
+  const affidata = alias(incaricati, "affidata");
   return db()
     .select({
       richiesta: richiesteContatto,
       gestore: gestore.nome,
       // Consulente attuale della cliente (per le candidature: probabile sponsor).
       consulente: sql<string | null>`${incaricati.nome} || ' ' || ${incaricati.cognome} || ' (' || ${incaricati.codice} || ')'`,
+      // Contatti dal sito (decisione 39): incaricata del link o scelta dalla sede, prodotto, e chi segue già quell'email.
+      affidata: sql<string | null>`${affidata.nome} || ' ' || ${affidata.cognome} || ' (' || ${affidata.codice} || ')'`,
+      prodotto: prodotti.nome,
+      giaCliente: sql<string | null>`(select string_agg(distinct i.nome || ' ' || i.cognome || ' (' || i.codice || ')', ', ')
+        from app.clienti c join app.incaricati i on i.id = c.incaricato_id where c.email = ${richiesteContatto.email})`,
     })
     .from(richiesteContatto)
     .leftJoin(gestore, eq(gestore.id, richiesteContatto.gestitaDa))
     .leftJoin(clienti, eq(clienti.id, richiesteContatto.clienteId))
     .leftJoin(incaricati, eq(incaricati.id, clienti.incaricatoId))
+    .leftJoin(affidata, eq(affidata.id, richiesteContatto.incaricatoId))
+    .leftJoin(prodotti, eq(prodotti.id, richiesteContatto.prodottoId))
     .orderBy(sql`${richiesteContatto.stato} = 'gestita'`, desc(richiesteContatto.creatoIl))
     .limit(200);
 }
@@ -152,7 +160,10 @@ export const NOMI_AZIONI: Record<string, string> = {
   "incaricato.link_password_inviato": "Link password inviato",
   "password.reimpostata": "Password reimpostata",
   "staff.accesso": "Accesso staff",
-  "richiesta.gestita": "Richiesta sponsor gestita",
+  "richiesta.gestita": "Richiesta di contatto gestita",
+  "richiesta.assegnata": "Contatto dal sito affidato",
+  "sito.collegato": "Sito collegato",
+  "sito.scollegato": "Sito scollegato",
   "staff.creato": "Account staff creato",
   "prodotto.creato": "Prodotto creato",
   "prodotto.modificato": "Prodotto modificato",

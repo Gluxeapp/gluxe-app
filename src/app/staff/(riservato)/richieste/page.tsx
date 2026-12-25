@@ -2,11 +2,12 @@ import { Suspense } from "react";
 import { segnaRichiestaGestita } from "@/app/azioni/staff";
 import { Caricamento, Scheda, Titolo } from "@/components/ui";
 import { dataOra, elencoRichieste } from "@/lib/dati-staff";
+import { ModuloAssegna } from "./modulo-assegna";
 
 export default function Richieste() {
   return (
     <>
-      <Titolo sottotitolo="Persone che vogliono diventare incaricate senza un codice sponsor, clienti registrati che chiedono una consulente e clienti che si candidano come incaricate da &quot;Guadagna con G LUXE&quot;. Contattale e comunica il codice (o assegna il cliente dalla sua scheda).">
+      <Titolo sottotitolo="Persone che vogliono diventare incaricate senza un codice sponsor, clienti registrati che chiedono una consulente e clienti che si candidano come incaricate da &quot;Guadagna con G LUXE&quot;, contatti dal sito. Contattale e comunica il codice (o assegna il cliente dalla sua scheda).">
         Richieste di contatto
       </Titolo>
       <Suspense fallback={<Caricamento />}>
@@ -21,7 +22,7 @@ async function Elenco() {
   if (richieste.length === 0) return <p className="text-testo-tenue">Nessuna richiesta.</p>;
   return (
     <div className="space-y-4">
-      {richieste.map(({ richiesta: r, gestore, consulente }) => (
+      {richieste.map(({ richiesta: r, gestore, consulente, affidata, prodotto, giaCliente }) => (
         <Scheda key={r.id} className={r.stato === "gestita" ? "opacity-60" : ""}>
           <div className="flex flex-wrap items-start justify-between gap-2">
             <div>
@@ -32,7 +33,11 @@ async function Elenco() {
                     ? "cliente: chiede una consulente"
                     : r.tipo === "candidatura"
                       ? "cliente: si candida come incaricata"
-                      : "vuole diventare incaricata"}
+                      : r.tipo === "acquisto"
+                        ? "dal sito: vuole acquistare"
+                        : r.chiaveApiId
+                          ? "dal sito: vuole diventare incaricata"
+                          : "vuole diventare incaricata"}
                 </span>
               </p>
               <p className="mt-1 text-sm">
@@ -50,6 +55,16 @@ async function Elenco() {
                   {consulente ? ` Sua consulente: ${consulente}.` : " Senza consulente."}
                 </p>
               )}
+              {r.tipo === "acquisto" && (
+                <p className="mt-1 text-xs text-testo-tenue">
+                  {prodotto && `Le interessa ${prodotto}. `}
+                  {!affidata ? "Da affidare a un'incaricata." : r.dalLink ? `Arrivata dal link di ${affidata}.` : `Affidata dalla sede a ${affidata}.`}
+                </p>
+              )}
+              {r.tipo === "acquisto" && giaCliente && (
+                <p className="mt-1 text-xs text-oro-chiaro">Questa email è già di una cliente di {giaCliente}: i suoi ordini restano a lei.</p>
+              )}
+              {r.tipo === "incaricata" && affidata && <p className="mt-1 text-xs text-testo-tenue">Arrivata dal link di {affidata}: probabile sponsor.</p>}
               {r.messaggio && <p className="mt-2 whitespace-pre-line rounded-lg border border-bordo bg-nero p-3 text-sm">{r.messaggio}</p>}
             </div>
             <p className="text-xs text-testo-tenue">
@@ -67,16 +82,19 @@ async function Elenco() {
               {r.note ? ` · ${r.note}` : ""}
             </p>
           ) : (
-            <form action={segnaRichiestaGestita} className="mt-4 flex flex-wrap gap-3">
-              <input type="hidden" name="id" value={r.id} />
-              <input
-                name="note"
-                placeholder="Note (es. codice sponsor comunicato)"
-                aria-label="Note"
-                className="min-w-0 flex-1 rounded-lg border border-bordo bg-nero px-3 py-2 text-sm"
-              />
-              <button className="rounded-lg bg-oro px-4 py-2 text-sm font-semibold text-nero">Segna come gestita</button>
-            </form>
+            <>
+              {r.tipo === "acquisto" && <ModuloAssegna id={r.id} giaAffidato={!!affidata} />}
+              <form action={segnaRichiestaGestita} className="mt-4 flex flex-wrap gap-3">
+                <input type="hidden" name="id" value={r.id} />
+                <input
+                  name="note"
+                  placeholder="Note (es. codice sponsor comunicato)"
+                  aria-label="Note"
+                  className="min-w-0 flex-1 rounded-lg border border-bordo bg-nero px-3 py-2 text-sm"
+                />
+                <button className="rounded-lg bg-oro px-4 py-2 text-sm font-semibold text-nero">Segna come gestita</button>
+              </form>
+            </>
           )}
         </Scheda>
       ))}

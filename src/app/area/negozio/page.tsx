@@ -14,6 +14,7 @@ import { licenzaScaduta } from "@/lib/licenze";
 import { clientiDellIncaricata, ordiniDelNegozio, statoNegozio } from "@/lib/negozio";
 import { dataOra, ETICHETTE_STATO, numeroOrdine } from "@/lib/ordini";
 import { CondividiLink } from "./condividi";
+import { ContattiSito } from "./contatti-sito";
 
 export default function PaginaNegozio() {
   return (
@@ -59,6 +60,8 @@ async function Contenuto() {
           </Link>
         )}
       </Scheda>
+
+      <ContattiSito incaricatoId={incaricato.id} codice={incaricato.codice} aperto={stato.aperto} />
 
       <Scheda>
         <h2 className="font-titoli text-xl text-oro-chiaro">I tuoi contatti nel profilo dei clienti</h2>

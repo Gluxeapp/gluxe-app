@@ -410,6 +410,30 @@ try {
     await voce("revoca", { validaFino: null, revocaDi: v.id });
     await voce("revoca", { validaFino: null, revocaDi: v.id });
   });
+  // 1h) Contatti dal sito vetrina e chiavi dei siti (migrazione 0015, decisione 39).
+  const chiaveSito = async (tx) => (await tx`insert into app.chiavi_api (nome, impronta, chiave_pubblica) values ('Prova', 'impronta-di-prova', 'x') returning id`)[0].id;
+  const dalSito = (tx, k, invio) => tx`insert into app.richieste_contatto (nome, cognome, telefono, email, citta, tipo, chiave_api_id, invio_id, consenso_il, informativa)
+    values ('A', '', '3330000000', 'a@gluxe.test', 'Milano', 'acquisto', ${k}, ${invio}, now(), 'v1')`;
+  await deveFallire("lo stesso invio dal sito salvato due volte", async (tx) => {
+    const k = await chiaveSito(tx);
+    const invio = crypto.randomUUID();
+    await dalSito(tx, k, invio);
+    await dalSito(tx, k, invio);
+  });
+  await deveFallire("contatto dal sito senza consenso", async (tx) => {
+    const k = await chiaveSito(tx);
+    await tx`insert into app.richieste_contatto (nome, cognome, telefono, email, citta, tipo, chiave_api_id, invio_id)
+      values ('A', '', '3330000000', 'a@gluxe.test', 'Milano', 'acquisto', ${k}, ${crypto.randomUUID()})`;
+  });
+  await deveFallire("riattivare la chiave di un sito scollegato", async (tx) => {
+    const k = await chiaveSito(tx);
+    await tx`update app.chiavi_api set revocata_il = now() where id = ${k}`;
+    await tx`update app.chiavi_api set revocata_il = null where id = ${k}`;
+  });
+  await deveFallire("cancellare la chiave di un sito", async (tx) => {
+    const k = await chiaveSito(tx);
+    await tx`delete from app.chiavi_api where id = ${k}`;
+  });
   // 1g) Candidature delle clienti da "Guadagna con G LUXE" (migrazione 0013).
   const candidatura = async (tx, clienteId, messaggio = null) => tx`
     insert into app.richieste_contatto (nome, cognome, telefono, email, citta, tipo, cliente_id, messaggio)

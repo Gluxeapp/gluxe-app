@@ -18,6 +18,7 @@ const voci: { href: string; etichetta: string; ruoli: RuoloStaff[] }[] = [
   { href: "/staff/piano", etichetta: "Impostazioni del piano", ruoli: ["amministrazione"] },
   { href: "/staff/parametri", etichetta: "Parametri del piano", ruoli: ["amministrazione"] },
   { href: "/staff/richieste", etichetta: "Richieste di contatto", ruoli: ["amministrazione"] },
+  { href: "/staff/siti", etichetta: "Siti collegati", ruoli: ["amministrazione"] },
   { href: "/staff/registro", etichetta: "Registro modifiche", ruoli: ["amministrazione"] },
 ];
 

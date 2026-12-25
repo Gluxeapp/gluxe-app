@@ -35,7 +35,7 @@ async function Contenuto() {
       ? [
           { etichetta: "Incaricati attivi", valore: numeri.incaricatiAttivi, href: "/staff/incaricati" },
           { etichetta: "Nuovi negli ultimi 30 giorni", valore: numeri.nuoviUltimi30Giorni, href: "/staff/incaricati" },
-          { etichetta: "Richieste sponsor da gestire", valore: numeri.richiesteNuove, href: "/staff/richieste" },
+          { etichetta: "Richieste di contatto da gestire", valore: numeri.richiesteNuove, href: "/staff/richieste" },
         ]
       : []),
   ];
